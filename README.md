@@ -24,3 +24,6 @@
 - [ ] `https://appyfact.app/app-ads.txt`가 열리는지, AdMob에서 "확인됨"인지 보기
 - [ ] 앱 1.0에 로그인이 들어가면 `delete-account.html` 올리고 `sitemap.xml`에 추가
 - 참고: 2026-12-10 Search Console 404 알림은 지운 `images/gradation-duel-icon.png` 때문일 가능성이 커요. 일부러 지운 파일이라 고칠 필요 없어요.
+
+## 서비스를 접을 때
+순서와 할 일은 앱 저장소 `easyfold-app`의 `docs/SHUTDOWN_CHECKLIST.md`에 있어요. 이 사이트와 도메인은 **맨 마지막**에 정리하고, 도메인은 1~2년 더 유지하는 걸 권해요.
